@@ -51,11 +51,11 @@
     "@labbs/openblock-core": "workspace:*"
   },
   "devDependencies": {
-    "@microsoft/api-extractor": "^7.60.1",
-    "@types/react": "^19.3.0",
+    "@microsoft/api-extractor": "^7.60.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "typescript": "~6.0.3",
-    "vite": "^8.3.6",
+    "vite": "^8.4.0",
     "vite-plugin-dts": "^5.1.2"
   },
   "peerDependencies": {
